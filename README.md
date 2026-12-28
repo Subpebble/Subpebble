@@ -50,16 +50,6 @@ My current learning path combines **cloud infrastructure, networking, Linux, aut
 - 🛡️ Cyber Security fundamentals
 - 📚 Continuous learning and hands-on projects
 
-### Cloud Journey
-
-Currently exploring and practicing:
-
-- **AWS** — EC2, VPC, IAM, S3, RDS, Load Balancing, Auto Scaling
-- **Networking** — IPv4/IPv6, CIDR, subnetting, routing, public/private networks
-- **Linux** — command line, permissions, processes, services and system administration
-- **Security** — IAM, security groups, least privilege, network security and cloud security fundamentals
-- **Tools** — Git, GitHub, AWS CLI and Linux CLI
-
 <br>
 
 ## Technologies & Tools
