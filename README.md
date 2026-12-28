@@ -3,7 +3,7 @@
 <div align="center">
   <samp>
     <b>
-      Computer Science & STEAM Research
+      IT • Science • Engineering
       <br>
       Hi, I'm Sepka!
       <br>
@@ -36,7 +36,7 @@
 
 ## About Me
 
-I'm a student in IT who researches **Computer Science** across **STEAM** — Science, Technology, Engineering, Arts, and Mathematics. Cloud engineering is one of my tools, not the whole story.
+I love **IT**, **science**, and **engineering** — so I research **Computer Science** across **STEAM**: Science, Technology, Engineering, Arts, and Mathematics. Cloud is one of my tools, not the whole story.
 
 Each project here starts as a question and ends as a small, measurable result: a simulation, a benchmark, or a working system. I rotate across algorithms, AI/ML, physics and computation, biology and computation, graphics, security, and cloud — because the interesting problems live where the fields meet.
 
@@ -84,7 +84,7 @@ I'm using GitHub as a research notebook: every repository states its question, m
 
 <div align="center">
   <samp>
-    <b>Computer Science • STEAM • Research • Continuous Learning</b>
+    <b>IT • Science • Engineering • STEAM Research</b>
   </samp>
 </div>
 
