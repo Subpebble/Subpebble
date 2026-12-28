@@ -3,7 +3,7 @@
 <div align="center">
   <samp>
     <b>
-      Cloud Engineer & Cloud Security Engineer
+      Computer Science & STEAM Research
       <br>
       Hi, I'm Sepka!
       <br>
@@ -25,20 +25,20 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/cloud_&_security-black" />
+  <img src="https://img.shields.io/badge/cs_%26_steam_research-black" />
 </div>
 
 <div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=ffffff&width=900&size=21&center=true&lines=I'm+a+student+passionate+about+technology;I'm+focused+on+Cloud+Engineering;I'm+learning+Cloud+Security;I'm+building+my+skills+in+AWS%2C+Linux%2C+Networking+and+Cyber+Security;Welcome+to+my+GitHub!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=ffffff&width=900&size=21&center=true&lines=I'm+a+student+researching+Computer+Science+and+STEAM;I+work+in+IT%2C+but+I+also+love+science;I+turn+questions+into+small+experiments+with+real+numbers;Cloud%2C+Linux%2C+networking+and+security+are+some+of+my+tools;Welcome+to+my+GitHub!" alt="Typing SVG"/>
 </div>
 
 <br>
 
 ## About Me
 
-I'm a student and technology enthusiast focused on building a career in **Cloud Engineering** and **Cloud Security Engineering**.
+I'm a student in IT who researches **Computer Science** across **STEAM** — Science, Technology, Engineering, Arts, and Mathematics. Cloud engineering is one of my tools, not the whole story.
 
-My current learning path combines **cloud infrastructure, networking, Linux, automation, and cybersecurity**. I enjoy learning by building projects, practicing in labs, and understanding how systems work from the infrastructure level up.
+Each project here starts as a question and ends as a small, measurable result: a simulation, a benchmark, or a working system. I rotate across algorithms, AI/ML, physics and computation, biology and computation, graphics, security, and cloud — because the interesting problems live where the fields meet.
 
 <br>
 
@@ -46,7 +46,7 @@ My current learning path combines **cloud infrastructure, networking, Linux, aut
 
 > Learn the fundamentals. Build real systems. Break them safely. Understand why they work.
 
-I'm using GitHub to document my learning journey, cloud labs, infrastructure projects, security experiments, and technical notes.
+I'm using GitHub as a research notebook: every repository states its question, method, findings with numbers, and limitations.
 
 <br>
 
@@ -69,7 +69,7 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 ## Connect With Me
 
 <div align="center">
-  <a href="https://github.com/arlec">
+  <a href="https://github.com/Subpebble">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=fff" />
   </a>
   <a href="https://www.linkedin.com/in/sepka-rahmadhani-56236140b">
@@ -84,7 +84,7 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 
 <div align="center">
   <samp>
-    <b>Cloud Engineering • Cloud Security • Cyber Security • Continuous Learning</b>
+    <b>Computer Science • STEAM • Research • Continuous Learning</b>
   </samp>
 </div>
 
