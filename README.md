@@ -50,15 +50,6 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 
 <br>
 
-## Goals
-
-- Become a professional **Cloud Engineer**
-- Develop into a **Cloud Security Engineer**
-- Build secure and scalable cloud infrastructure
-- Strengthen networking, Linux and cybersecurity fundamentals
-- Build real-world cloud projects and document the process
-- Continuously improve through hands-on practice
-
 <br>
 
 ## GitHub Stats
