@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=b4502a"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=ffffff"/>
 
 <div align="center">
   <samp>
@@ -13,7 +13,7 @@
 
 <div align="center">
   <p align="center">
-    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Farlec&s=21&c=b4502a&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
+    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2FSubpebble&s=21&c=ffffff&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
   </p>
 </div>
 
@@ -29,7 +29,7 @@
 </div>
 
 <div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=c65a33&width=900&size=21&center=true&lines=I'm+a+student+passionate+about+technology;I'm+focused+on+Cloud+Engineering;I'm+learning+Cloud+Security;I'm+building+my+skills+in+AWS%2C+Linux%2C+Networking+and+Cyber+Security;Welcome+to+my+GitHub!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=ffffff&width=900&size=21&center=true&lines=I'm+a+student+passionate+about+technology;I'm+focused+on+Cloud+Engineering;I'm+learning+Cloud+Security;I'm+building+my+skills+in+AWS%2C+Linux%2C+Networking+and+Cyber+Security;Welcome+to+my+GitHub!" alt="Typing SVG"/>
 </div>
 
 <br>
@@ -56,10 +56,10 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 
 <div align="center">
 
-  | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=arlec&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arlec&theme=nord_dark) |
+  | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Subpebble&theme=dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Subpebble&theme=dark) |
   | :-: | :-: |
 
-  | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arlec&theme=nord_dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=arlec&theme=nord)](https://git.io/streak-stats) |
+  | ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Subpebble&theme=dark) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Subpebble&theme=dark)](https://git.io/streak-stats) |
   | :-: | :-: |
 
 </div>
@@ -70,13 +70,13 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 
 <div align="center">
   <a href="https://github.com/arlec">
-    <img src="https://img.shields.io/badge/GitHub-2e3440?style=for-the-badge&logo=github&logoColor=fff" />
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=fff" />
   </a>
   <a href="https://www.linkedin.com/in/sepka-rahmadhani-56236140b">
-    <img src="https://img.shields.io/badge/LinkedIn-2e3440?style=for-the-badge&logo=linkedin&logoColor=fff" />
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=fff" />
   </a>
   <a href="https://www.instagram.com/arleceo">
-    <img src="https://img.shields.io/badge/Instagram-2e3440?style=for-the-badge&logo=instagram&logoColor=fff" />
+    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=fff" />
   </a>
 </div>
 
@@ -91,4 +91,4 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 <br>
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=b4502a&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=100&section=footer"/>
