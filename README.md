@@ -3,7 +3,7 @@
 <div align="center">
   <samp>
     <b>
-      IT • Science • Engineering
+      STEAM
       <br>
       Hi, I'm Sepka!
       <br>
@@ -84,7 +84,7 @@ I'm using GitHub as a research notebook: every repository states its question, m
 
 <div align="center">
   <samp>
-    <b>IT • Science • Engineering • STEAM Research</b>
+    <b>STEAM Research</b>
   </samp>
 </div>
 
