@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=5cadc0"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=b4502a"/>
 
 <div align="center">
   <samp>
@@ -13,7 +13,7 @@
 
 <div align="center">
   <p align="center">
-    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Farlec&s=21&c=5cadc0&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
+    <img align="center" src="https://visit-counter.vercel.app/counter.png?page=https%3A%2F%2Fgithub.com%2Farlec&s=21&c=b4502a&bg=00000000&no=2&ff=digi&tb=Profile+Visits%3A++&ta=" />
   </p>
 </div>
 
@@ -29,7 +29,7 @@
 </div>
 
 <div align="center" width="100%">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=ae2323&width=900&size=21&center=true&lines=I'm+a+student+passionate+about+technology;I'm+focused+on+Cloud+Engineering;I'm+learning+Cloud+Security;I'm+building+my+skills+in+AWS%2C+Linux%2C+Networking+and+Cyber+Security;Welcome+to+my+GitHub!" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=c65a33&width=900&size=21&center=true&lines=I'm+a+student+passionate+about+technology;I'm+focused+on+Cloud+Engineering;I'm+learning+Cloud+Security;I'm+building+my+skills+in+AWS%2C+Linux%2C+Networking+and+Cyber+Security;Welcome+to+my+GitHub!" alt="Typing SVG"/>
 </div>
 
 <br>
@@ -91,4 +91,4 @@ I'm using GitHub to document my learning journey, cloud labs, infrastructure pro
 <br>
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=5cadc0&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=b4502a&height=100&section=footer"/>
