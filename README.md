@@ -40,31 +40,6 @@ I'm a student and technology enthusiast focused on building a career in **Cloud 
 
 My current learning path combines **cloud infrastructure, networking, Linux, automation, and cybersecurity**. I enjoy learning by building projects, practicing in labs, and understanding how systems work from the infrastructure level up.
 
-### Current Focus
-
-- ☁️ Cloud Engineering
-- 🔐 Cloud Security
-- 🌐 Networking & Infrastructure
-- 🐧 Linux & System Administration
-- ⚙️ Cloud Automation & CLI
-- 🛡️ Cyber Security fundamentals
-- 📚 Continuous learning and hands-on projects
-
-<br>
-
-## Technologies & Tools
-
-<div align="center" style="display: inline_block"><br>
-  <img width="45" src="https://skillicons.dev/icons?i=aws" />
-  <img width="45" src="https://skillicons.dev/icons?i=linux" />
-  <img width="45" src="https://skillicons.dev/icons?i=git" />
-  <img width="45" src="https://skillicons.dev/icons?i=github" />
-  <img width="45" src="https://skillicons.dev/icons?i=postman" />
-  <img width="45" src="https://skillicons.dev/icons?i=docker" />
-  <img width="45" src="https://skillicons.dev/icons?i=python" />
-  <img width="45" src="https://skillicons.dev/icons?i=terraform" />
-</div>
-
 <br>
 
 ## Learning Philosophy
